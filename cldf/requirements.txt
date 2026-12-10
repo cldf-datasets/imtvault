@@ -12,7 +12,7 @@ chardet==5.2.0
 cldfbench==2.0.1
 -e git+https://github.com/cldf-datasets/barlowhandandfive@4132121bbd7bbba7767e629ccac8523456e2bafd#egg=cldfbench_barlowhandandfive
 -e git+https://github.com/cldf-datasets/doreco/@bdda65ed3525a3f1e089a40f780e5b9b6080fd54#egg=cldfbench_doreco
--e git+https://github.com/cldf-datasets/imtvault@9bc7cb9845b0a581b5765e2a56de139b84b3d71d#egg=cldfbench_imtvault
+-e git+https://github.com/cldf-datasets/imtvault@916aab0ac064523e5c2636e6c5bcb4b129c82a7d#egg=cldfbench_imtvault
 cldfcatalog==1.5.1
 cldfgeojson==2.0.0
 -e git+https://github.com/cldf/cldfviz@69f2931eaae2e12fca7baa952a4cc1d7526e616b#egg=cldfviz
@@ -49,7 +49,7 @@ packaging==24.1
 pluggy==1.5.0
 prettytable==3.18.0
 pybtex==0.24.0
-pycldf==2.1.1
+pycldf==2.2.0
 pyclts==3.2.0
 pycountry==24.6.1
 pydub==0.25.1
